@@ -17,7 +17,7 @@
     <h2>♟️ Chess Sign-Up</h2>
     <a class="home-btn" href="index.html">← Back to Activities</a>
   </div>
-  <iframe src="https://forms.gle/nxi3nhiUj2kC5hgW8"></iframe>
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfz4htuC9zPKZzViIqPj5nXtRK-hoXDOXoBMnoj9eKwe2GrJA/viewform?usp=sharing&ouid=111868398808784744820"></iframe>
   <script>setTimeout(() => { window.location.href = "index.html"; }, 180000);</script>
 </body>
 </html>
