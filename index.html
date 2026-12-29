@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Activities Sign-Up</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #f4f6f9;
+      color: #1a202c;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+    }
+    h1 { font-size: 2.5rem; margin: 0; }
+    p { font-size: 1.2rem; color: #5a6577; margin: 0.5rem 0 0; text-align: center; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(220px, 320px));
+      gap: 1.5rem;
+    }
+    a.card {
+      background: #ffffff;
+      border: 3px solid #d8dee9;
+      border-radius: 16px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      transition: transform 0.15s, border-color 0.15s;
+    }
+    a.card:hover {
+      border-color: #2563eb;
+      transform: translateY(-2px);
+    }
+    .icon { font-size: 3.5rem; display: block; margin-bottom: 0.75rem; }
+    .title { font-size: 1.5rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div>
+    <h1>Student Activities Sign-Up</h1>
+    <p>Tap an activity below to open the sign-up form</p>
+  </div>
+
+  <div class="grid">
+    <a class="card" href="pingpong.html">
+      <span class="icon">🏓</span>
+      <div class="title">Ping Pong</div>
+    </a>
+    <a class="card" href="basketball.html">
+      <span class="icon">🏀</span>
+      <div class="title">Basketball</div>
+    </a>
+    <a class="card" href="football.html">
+      <span class="icon">🏈</span>
+      <div class="title">Football</div>
+    </a>
+    <a class="card" href="chess.html">
+      <span class="icon">♟️</span>
+      <div class="title">Chess</div>
+    </a>
+  </div>
+</body>
+</html>
